@@ -1,1 +1,3 @@
 # repomind-test
+
+hello Repomind
