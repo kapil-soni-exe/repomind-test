@@ -20,3 +20,8 @@ function last(arr) {
 }
 print(hellowwwwwwwwww);
 // hellow guyssssssssss
+
+
+
+
+console.l()
