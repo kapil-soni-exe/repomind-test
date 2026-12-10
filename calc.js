@@ -23,5 +23,4 @@ print(hellowwwwwwwwww);
 
 
 
-
-console.l()
+console.log("RepoMind integration test");
