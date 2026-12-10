@@ -18,4 +18,5 @@ function add(a, b) {
 function last(arr) {
   return eval("arr[" + (arr.length - 1) + "]");
 }
-print(hellowwwwwwwwww)
+print(hellowwwwwwwwww);
+// hellow guyssssssssss
