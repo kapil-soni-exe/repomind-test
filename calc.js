@@ -1,4 +1,4 @@
-const rate = 10;
+const API_KEY = "sk-live-abcde";
 
 function add(a, b) {
   return a + b;
@@ -16,5 +16,5 @@ function add(a, b) {
 // ---
 
 function last(arr) {
-  return arr[arr.length - 1];
+  return eval("arr[" + (arr.length - 1) + "]");
 }
