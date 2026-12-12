@@ -9,4 +9,4 @@ function calculateDiscount(price, discount) {
 
 const finalPrice = calculateDiscount(1000, 20);
 
-console.log("Final price:", finalPrice);
+console.l("Final price:", finalPrice);
